@@ -1,0 +1,361 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Reporte Noviembre 2026 — I Keu Ken Hostel</title>
+<meta name="robots" content="noindex, nofollow">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Montserrat:wght@700;800&family=Poppins:wght@300;400;500;600&display=swap" rel="stylesheet">
+<style>
+  :root{
+    --hielo:#7CB9E8; --hielo-hondo:#3D6B91;
+    --musgo:#5B7744; --arena:#C4A57B; --fuego:#D2691E;
+    --roca:#2C3E2D; --roca-suave:#6B7A6C;
+    --nieve:#F8F6F3; --blanco:#FFFFFF;
+    --borde:rgba(44,62,45,.10);
+  }
+  *{margin:0;padding:0;box-sizing:border-box}
+  html{-webkit-text-size-adjust:100%}
+  body{font-family:'Poppins',system-ui,sans-serif;font-weight:300;
+    background:var(--nieve);color:var(--roca);line-height:1.7;-webkit-font-smoothing:antialiased}
+  .wrap{max-width:740px;margin:0 auto;padding:0 20px}
+
+  .back{display:inline-flex;align-items:center;gap:7px;margin-top:28px;
+    font-size:.86rem;font-weight:500;color:var(--musgo);text-decoration:none}
+  .back:hover{color:var(--fuego)}
+  .back:focus-visible{outline:3px solid var(--hielo);outline-offset:3px}
+
+  header.top{padding:30px 0 34px;border-bottom:3px solid var(--hielo)}
+  .eyebrow{font-size:.72rem;font-weight:600;letter-spacing:.18em;text-transform:uppercase;
+    color:var(--hielo-hondo);margin-bottom:12px}
+  h1{font-family:'Montserrat',sans-serif;font-weight:800;
+    font-size:clamp(1.9rem,5.5vw,2.6rem);line-height:1.1;letter-spacing:-.02em}
+  .who{display:flex;gap:28px;flex-wrap:wrap;margin-top:20px;font-size:.88rem;color:var(--roca-suave)}
+  .who b{display:block;font-size:.68rem;font-weight:600;letter-spacing:.14em;
+    text-transform:uppercase;color:var(--hielo-hondo);margin-bottom:1px}
+
+  section{padding:38px 0;border-bottom:1px solid var(--borde)}
+  section:last-of-type{border-bottom:none}
+  h2{font-family:'Montserrat',sans-serif;font-weight:700;font-size:1.32rem;margin-bottom:8px}
+  .sub{color:var(--roca-suave);font-size:.93rem;margin-bottom:22px}
+  p+p{margin-top:12px}
+
+  .items{list-style:none;display:grid;gap:14px}
+  .item{background:var(--blanco);border:1px solid var(--borde);
+    border-left:4px solid var(--musgo);border-radius:4px 10px 10px 4px;padding:18px 22px}
+  .item.alert{border-left-color:var(--fuego)}
+  .item h3{font-family:'Montserrat',sans-serif;font-weight:700;font-size:1rem;margin-bottom:5px}
+  .item p{font-size:.92rem;color:var(--roca-suave)}
+  .why{display:block;margin-top:9px;padding-top:9px;border-top:1px dashed var(--borde);
+    font-size:.87rem;color:var(--roca)}
+  .why b{color:var(--fuego);font-weight:600}
+
+  .kpis{display:grid;grid-template-columns:repeat(auto-fit,minmax(150px,1fr));gap:14px}
+  .kpi{background:var(--blanco);border:1px solid var(--borde);border-radius:12px;
+    padding:20px;text-align:center}
+  .kpi .lab{font-size:.7rem;font-weight:600;letter-spacing:.12em;text-transform:uppercase;
+    color:var(--hielo-hondo);margin-bottom:7px}
+  .kpi .val{font-family:'Montserrat',sans-serif;font-weight:800;font-size:2rem;line-height:1}
+
+  /* Marcador de dato pendiente — imposible de pasar por alto */
+  .falta{background:#FFF3CD;color:#7A5B00;border:2px dashed #D9A400;
+    border-radius:6px;padding:1px 9px;font-family:'Montserrat',sans-serif;
+    font-weight:700;font-size:.95rem;letter-spacing:.02em}
+  .aviso{background:#FFF3CD;border:2px dashed #D9A400;border-radius:10px;
+    padding:18px 22px;margin-bottom:24px;font-size:.9rem;color:#7A5B00}
+  .aviso b{font-weight:600}
+
+  .reco{background:rgba(124,185,232,.13);border-radius:12px;padding:24px 26px}
+  .reco h3{font-family:'Montserrat',sans-serif;font-weight:700;font-size:1.02rem;margin-bottom:8px}
+  .reco ul{margin:0;padding-left:20px}
+  .reco li{margin-bottom:9px;font-size:.93rem;color:var(--roca)}
+  .reco li:last-child{margin-bottom:0}
+
+  footer{margin-top:20px;padding:28px 0 48px;border-top:1px solid var(--borde);
+    font-size:.84rem;color:var(--roca-suave)}
+  footer a{color:var(--musgo);font-weight:500;text-decoration:none;
+    border-bottom:1px solid rgba(91,119,68,.3)}
+  footer a:hover{color:var(--fuego);border-bottom-color:var(--fuego)}
+
+  @media (max-width:560px){
+    section{padding:30px 0}
+    .item{padding:16px 18px}
+  }
+  @media (prefers-reduced-motion:reduce){*{transition:none!important}}
+  @media print{
+    body{background:#fff}
+    .back{display:none}
+    section{break-inside:avoid}
+  }
+  /* Comparativa mes a mes */
+  .comp{width:100%;border-collapse:collapse;background:var(--blanco);border:1px solid var(--borde);
+    border-radius:12px;overflow:hidden;font-size:.92rem}
+  .comp th,.comp td{padding:12px 16px;text-align:right;border-bottom:1px solid var(--borde)}
+  .comp th:first-child,.comp td:first-child{text-align:left}
+  .comp thead th{font-size:.7rem;font-weight:600;letter-spacing:.12em;text-transform:uppercase;
+    color:var(--hielo-hondo);background:rgba(124,185,232,.10)}
+  .comp tbody tr:last-child td{border-bottom:none}
+  .comp td.nov{font-family:'Montserrat',sans-serif;font-weight:700}
+  .comp .var{font-size:.84rem;color:var(--musgo);font-weight:600}
+  .comp .var.igual{color:var(--roca-suave)}
+  .corte{background:rgba(196,165,123,.15);border-radius:10px;padding:16px 20px;
+    font-size:.9rem;margin-bottom:24px}
+  .item.hecho{border-left-color:var(--musgo)}
+  .item.pasa{border-left-color:var(--arena)}
+  .estado{display:inline-block;font-size:.68rem;font-weight:600;letter-spacing:.1em;
+    text-transform:uppercase;padding:2px 9px;border-radius:20px;margin-bottom:6px}
+  .estado.ok{background:rgba(91,119,68,.14);color:var(--musgo)}
+  .estado.dic{background:rgba(196,165,123,.22);color:#7a5c2e}
+  @media (max-width:560px){ .comp th,.comp td{padding:10px 10px;font-size:.84rem} }
+</style>
+</head>
+<body>
+
+<div class="wrap">
+
+  <a class="back" href="./">← Todos los reportes</a>
+
+  <header class="top">
+    <div class="eyebrow">Mes 2 · Plan Plus</div>
+    <h1>Noviembre 2026</h1>
+    <div class="who">
+      <div><b>Para</b> I Keu Ken Hostel</div>
+      <div><b>De</b> Teo Cicciari</div>
+      <div><b>Período</b> 1 al 30 de noviembre</div>
+    </div>
+  </header>
+
+  <section>
+    <h2>Qué se hizo este mes</h2>
+    <p class="sub">Noviembre fue el mes de dejar el sitio listo para la temporada:
+      habitaciones, fotos y promociones al día, y un análisis del mercado de El Calafate
+      para decidir con datos.</p>
+
+    <ul class="items">
+      <li class="item alert">
+        <h3>Nueva habitación: Compartida Femenina</h3>
+        <p>Se sumó al sitio con sus fotos —la habitación y los dos baños de mujeres—, en
+          español y en inglés, y con su propio botón para consultar.</p>
+        <span class="why"><b>Por qué importa:</b> en El Calafate más de la mitad de los
+          viajeros de hostel viaja sola. Una habitación solo para mujeres es justo lo que
+          busca la viajera que llega por su cuenta, y ahora la encuentra en el sitio.</span>
+      </li>
+
+      <li class="item">
+        <h3>Fotos nuevas en casi todas las habitaciones</h3>
+        <p>La <strong>Privada Doble</strong> estrenó nueve fotos de sus tres temáticas
+          (Friends, Pantera Rosa y Pinky y Cerebro). La <strong>Cabaña Privada</strong>
+          sumó cuatro del cuarto, la <strong>Triple</strong> tiene portada nueva, y la
+          galería suma dos fotos de la sala de estar de arriba, con la vista al lago.</p>
+        <span class="why"><b>Por qué importa:</b> las fotos son lo que decide una reserva.
+          Varias de las anteriores mostraban ropa de cama y una distribución de camas que
+          ya no existen; ahora el huésped ve lo que va a encontrar.</span>
+      </li>
+
+      <li class="item">
+        <h3>Las fotos ahora se ven completas</h3>
+        <p>La mayoría de las fotos están sacadas con el celular de pie, y el marco donde
+          se mostraban era apaisado: se veía menos de la mitad de cada imagen y se
+          cortaban las cabeceras y los carteles de las temáticas. Se rediseñó el marco
+          para que muestren mucho más, y se ajustó una por una dónde poner el foco.</p>
+        <span class="why"><b>Por qué importa:</b> las temáticas son lo que hace distinto a
+          I Keu Ken, y ahora se ven. De paso se corrigió un detalle en tablets, donde el
+          botón "Consultar" de la primera habitación quedaba tapado.</span>
+      </li>
+
+      <li class="item">
+        <h3>La habitación que más crece va primera</h3>
+        <p>La Compartida con Baño Privado pasó al primer lugar de la sección de
+          habitaciones.</p>
+        <span class="why"><b>Por qué importa:</b> según los datos de Hostelworld, el
+          dormitorio de 4 camas con baño propio es el formato que más se vende en El
+          Calafate: estuvo entre los cinco más vendidos los once meses del año.</span>
+      </li>
+
+      <li class="item">
+        <h3>Promociones al día para la temporada</h3>
+        <p>Se sumó la <strong>promo de referidos</strong> —10% para huéspedes extranjeros
+          que vienen recomendados, pagando en efectivo— y se sacó la
+          <strong>4x3 de reserva anticipada</strong>.</p>
+        <span class="why"><b>Por qué importa:</b> ocho de cada diez viajeros se quedan una
+          o dos noches en El Calafate. Una promo que pedía cuatro noches no le hablaba a
+          casi nadie; la de referidos apunta al público que más llega.</span>
+      </li>
+
+      <li class="item">
+        <h3>Nuevo bloque de voluntariado</h3>
+        <p>Una sección que lleva directo a su publicación en Worldpackers, para quien
+          quiera quedarse unas semanas dando una mano a cambio de alojamiento.</p>
+        <span class="why"><b>Por qué importa:</b> es la única forma de que alguien se
+          quede semanas y no un par de noches, y Worldpackers es justo el canal que usan
+          los mochileros que más visitan El Calafate.</span>
+      </li>
+
+      <li class="item">
+        <h3>Extra: informe del mercado de El Calafate</h3>
+        <p>Con los reportes de Hostelworld que me mandaron armé un análisis de los últimos
+          once meses: qué habitaciones se venden, de dónde viene la gente, con cuánta
+          anticipación reserva y qué conviene hacer con eso.</p>
+        <p><a href="mercado-elcalafate-2026.html" style="color:var(--musgo);font-weight:500">Ver el informe de mercado →</a></p>
+      </li>
+    </ul>
+  </section>
+
+  <section>
+    <h2>Los números de noviembre</h2>
+    <p class="sub">Arrancó la temporada y se nota.</p>
+
+    <div class="corte">
+      <b>Un aviso sobre la medición:</b> entre el 4 y el 11 de noviembre la herramienta
+      quedó sin registrar por un cambio de configuración. Se detectó y se corrigió el 11.
+      Por eso, para comparar con octubre, uso el promedio por día de los días medidos.
+    </div>
+
+    <div class="kpis">
+      <div class="kpi">
+        <div class="lab">Páginas vistas</div>
+        <div class="val">540</div>
+      </div>
+      <div class="kpi">
+        <div class="lab">Por día, en promedio</div>
+        <div class="val">25</div>
+      </div>
+      <div class="kpi">
+        <div class="lab">Clics para reservar</div>
+        <div class="val">160</div>
+      </div>
+    </div>
+
+    <p style="margin-top:26px"><strong>Por cada diez visitas a la portada hubo cuatro
+      clics hacia el sistema de reservas.</strong> Son clics, no personas: alguien que
+      consulta por dos habitaciones cuenta dos veces. Pero muestra que la gente que entra
+      no solo mira, sino que avanza.</p>
+
+    <h3 style="font-family:'Montserrat',sans-serif;font-size:1.02rem;margin:30px 0 12px">
+      Comparado con octubre</h3>
+    <table class="comp">
+      <thead>
+        <tr><th></th><th>Octubre (16 al 31)</th><th>Noviembre</th><th></th></tr>
+      </thead>
+      <tbody>
+        <tr><td>Páginas vistas por día</td><td>14</td><td class="nov">25</td><td class="var">+82%</td></tr>
+        <tr><td>Clics para reservar por día</td><td>4,4</td><td class="nov">7,4</td><td class="var">+69%</td></tr>
+        <tr><td>Entraron desde el celular</td><td>36%</td><td class="nov">67%</td><td class="var">casi el doble</td></tr>
+        <tr><td>Llegaron desde Google, en total</td><td>40</td><td class="nov">40</td><td class="var igual">igual</td></tr>
+      </tbody>
+    </table>
+
+    <p style="margin-top:20px"><strong>El sitio casi duplicó sus visitas diarias.</strong>
+      Y cambió cómo entra la gente: en octubre la mayoría lo hacía desde la computadora,
+      en noviembre dos de cada tres entraron desde el celular. Es lo que anticipaba el
+      análisis de mercado: en temporada, el viajero ya está en la Patagonia y busca dónde
+      dormir con el teléfono en la mano.</p>
+
+    <h3 style="font-family:'Montserrat',sans-serif;font-size:1.02rem;margin:30px 0 12px">
+      De dónde llegó la gente</h3>
+    <ul class="items">
+      <li class="item">
+        <h3>Directo — 390</h3>
+        <p>Escribieron la dirección, la tenían guardada o llegaron desde un portal o una
+          app de mensajería. Es la gran mayoría, como en octubre.</p>
+      </li>
+      <li class="item">
+        <h3>Buscadores — 50</h3>
+        <p>Google trajo 40, igual que en octubre, y aparecen 10 desde Ecosia, otro
+          buscador que usan bastante los europeos.</p>
+      </li>
+      <li class="item">
+        <h3>Instagram — 10</h3>
+        <p>Las redes siguen trayendo algo de gente al sitio.</p>
+      </li>
+    </ul>
+
+    <h3 style="font-family:'Montserrat',sans-serif;font-size:1.02rem;margin:30px 0 12px">
+      Desde qué países</h3>
+    <div class="reco">
+      <ul>
+        <li><strong>Argentina — 250</strong> (casi la mitad)</li>
+        <li><strong>Chile — 100</strong> · <strong>Estados Unidos — 90</strong></li>
+        <li>Otros nueve países, entre ellos Italia, Canadá, Reino Unido y España — <strong>100</strong></li>
+      </ul>
+      <p style="margin-top:14px;font-size:.93rem"><strong>Chile apareció fuerte</strong>,
+        con una de cada cinco visitas, cuando en octubre no figuraba. Probablemente son
+        viajeros que combinan El Calafate con Torres del Paine y cruzan desde Puerto
+        Natales. Vale la pena tenerlos en cuenta.</p>
+    </div>
+
+    <p style="margin-top:26px;font-size:.9rem;color:var(--roca-suave)">
+      <em>Nota: la herramienta de medición trabaja con una muestra y redondea, así que
+      las cifras son aproximadas. Las de octubre están recalculadas con los datos ya
+      consolidados, que difieren del corte preliminar del informe anterior.</em>
+    </p>
+  </section>
+
+  <section>
+    <h2>Lo que prometí para noviembre</h2>
+    <p class="sub">En el informe de octubre quedaron dos mejoras técnicas para este mes.</p>
+
+    <ul class="items">
+      <li class="item hecho">
+        <span class="estado ok">Hecho</span>
+        <h3>Los botones ahora se anuncian bien</h3>
+        <p>Los botones del calendario de reservas y los de cambio de idioma tienen nombre,
+          así que quien usa un lector de pantalla sabe qué hace cada uno.</p>
+      </li>
+      <li class="item pasa">
+        <span class="estado dic">Pasa a diciembre</span>
+        <h3>Las protecciones del servidor</h3>
+        <p>Son configuraciones estándar que le indican al navegador cómo tratar el sitio
+          de forma segura. Requieren un ajuste en la cuenta donde está alojado el dominio,
+          y lo hago en los primeros días de diciembre.</p>
+      </li>
+    </ul>
+  </section>
+
+  <section>
+    <h2>Qué conviene hacer</h2>
+
+    <div class="reco">
+      <h3>Para diciembre, ya en temporada alta</h3>
+      <ul>
+        <li><strong>Responder rápido por WhatsApp.</strong> De diciembre a marzo la gente
+          reserva sobre la marcha y desde el celular: muchos buscan cama para esa misma
+          noche. El que contesta primero se queda con la reserva.</li>
+        <li><strong>Pedir reseñas en Google.</strong> Google sigue trayendo lo mismo que en
+          octubre. Las reseñas en Google Maps son lo que más ayuda a aparecer cuando
+          alguien busca "hostel El Calafate". Un cartelito en la recepción o un mensaje al
+          hacer el check out alcanzan.</li>
+        <li><strong>Pensar una tarifa no reembolsable con descuento.</strong> Es la tarifa
+          que más creció en el mercado este año: el viajero resigna flexibilidad para
+          pagar menos.</li>
+        <li><strong>Mandarme el reporte de Hostelworld de la propiedad.</strong> Con el de
+          la ciudad ya sabemos qué hace el mercado; con el de ustedes puedo decirles si le
+          están ganando.</li>
+      </ul>
+      <h3 style="margin-top:18px">Lo que hago yo en diciembre</h3>
+      <ul>
+        <li>Las protecciones del servidor que quedaron de noviembre.</li>
+        <li>Revisar los colores de los textos para que se lean bien en cualquier pantalla,
+          sobre todo en el celular al sol.</li>
+      </ul>
+    </div>
+  </section>
+
+  <footer>
+    <p>Reporte de noviembre 2026 · I Keu Ken Hostel · Plan de Mantenimiento Plus</p>
+    <p style="margin-top:8px">Cualquier duda me escribís.
+      <a href="https://teocicciari.com.ar" target="_blank" rel="noopener">Teo Cicciari</a>
+      · generado el <span id="hoy"></span></p>
+  </footer>
+
+</div>
+
+<script>
+  document.getElementById('hoy').textContent =
+    new Date().toLocaleDateString('es-AR', { day:'numeric', month:'long', year:'numeric' });
+</script>
+
+</body>
+</html>
