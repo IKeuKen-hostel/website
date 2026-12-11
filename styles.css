@@ -1713,6 +1713,55 @@ nav > .container > .btn-reservar {
     margin: 0 auto;
 }
 
+/* Aviso del bar sorpresa: beneficio que viene con cualquier reserva */
+.promo-bar {
+    display: flex;
+    align-items: center;
+    gap: 16px;
+    max-width: 800px;
+    margin: 30px auto 0;
+    padding: 18px 24px;
+    background: rgba(255,255,255,0.96);
+    border-radius: 16px;
+    box-shadow: 0 10px 30px rgba(0,0,0,0.12);
+    text-align: left;
+}
+
+.promo-bar-icon {
+    flex: none;
+    width: 46px;
+    height: 46px;
+    border-radius: 50%;
+    background: var(--color-orange);
+    color: var(--color-white);
+    display: flex;
+    align-items: center;
+    justify-content: center;
+}
+
+.promo-bar p {
+    margin: 0;
+    color: var(--color-dark);
+    font-size: 0.98rem;
+    line-height: 1.5;
+}
+
+.promo-bar strong {
+    display: block;
+    font-size: 1.05rem;
+    margin-bottom: 2px;
+}
+
+.cta .cta-bonus {
+    margin: 22px 0 0;
+    font-size: 0.98rem;
+    opacity: 0.85;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    gap: 8px;
+}
+
 .promo-card {
     background: var(--color-white);
     border-radius: 20px;

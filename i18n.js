@@ -121,6 +121,8 @@ const translations = {
         "promo.3.name": "Referidos",
         "promo.3.text": "¿Te recomendó un viajero que ya estuvo acá? Llevás 10% de descuento. Para huéspedes extranjeros, abonando en efectivo.",
         "promo.3.price": "10% de descuento",
+        "promo.bar.title": "Bar sorpresa: 10% de descuento",
+        "promo.bar.text": "Con tu reserva te regalamos un descuento en un bar de El Calafate. Cuando llegás, te mandamos el voucher al celular con la ubicación.",
         "vol.eyebrow": "Voluntariado",
         "vol.title": "Quedate más tiempo, sumate al equipo",
         "vol.text": "Buscamos viajeros que quieran dar una mano en el hostel a cambio de alojamiento. Es la forma de quedarse unas semanas en El Calafate, conocer gente de todo el mundo y vivir la Patagonia desde adentro.",
@@ -178,6 +180,7 @@ const translations = {
         // Booking
         "booking.title": "¿Listo para tu aventura patagónica?",
         "booking.subtitle": "Reservá ahora y viví una experiencia inolvidable en El Calafate",
+        "booking.bonus": "Además, con tu reserva: 10% de descuento en un bar sorpresa de El Calafate.",
         "booking.checkin": "Check-in",
         "booking.checkout": "Check-out",
         "booking.guests": "Huéspedes",
@@ -356,6 +359,8 @@ const translations = {
         "promo.3.name": "Referrals",
         "promo.3.text": "Did a traveller who stayed with us send you our way? You get 10% off. For international guests paying in cash.",
         "promo.3.price": "10% off",
+        "promo.bar.title": "Surprise bar: 10% off",
+        "promo.bar.text": "Your booking includes a discount at a bar in El Calafate. When you arrive, we'll send the voucher to your phone with the location.",
         "vol.eyebrow": "Volunteering",
         "vol.title": "Stay longer, join the team",
         "vol.text": "We are looking for travellers who want to lend a hand at the hostel in exchange for accommodation. It is the way to spend a few weeks in El Calafate, meet people from all over the world and live Patagonia from the inside.",
@@ -413,6 +418,7 @@ const translations = {
         // Booking
         "booking.title": "Ready for your Patagonian adventure?",
         "booking.subtitle": "Book now and enjoy an unforgettable experience in El Calafate",
+        "booking.bonus": "Plus, your booking includes 10% off at a surprise bar in El Calafate.",
         "booking.checkin": "Check-in",
         "booking.checkout": "Check-out",
         "booking.guests": "Guests",
